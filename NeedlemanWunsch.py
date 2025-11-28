@@ -183,12 +183,6 @@ def test_algorithms(seq1, seq2):
     print("  - El algoritmo Greedy puede fallar si tomar una decisión local empeora el futuro.")
     print("---------------------------------------------------------------\n")
 
-
-
-# =========================================
-# 5. Ejemplos para entregar
-# =========================================
-
 # Ejemplos manuales
 test_algorithms("AGCGTTA", "ACGTGA")
 test_algorithms("ATCG", "ATGG")
